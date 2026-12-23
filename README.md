@@ -1,4 +1,4 @@
-# Kardex Almacén - V3 (Fase 2.1)
+# Kardex Almacén (Fase 2.1)
 
 ## Resumen del Proyecto
 **Kardex Almacén** es un sistema de gestión de inventarios (Kardex), control de lotes y despachos diseñado específicamente para entornos de operatividad aislada. El sistema provee control de accesos, gestión de caducidades, paneles de administración y auditoría de movimientos sin depender de conectividad externa.
